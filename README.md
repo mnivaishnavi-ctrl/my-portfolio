@@ -1,4 +1,4 @@
-# Vaishnavi Choudhary — K-pop inspired portfolio
+# Vaishnavi Choudhary
 
 Plain HTML, CSS and vanilla JavaScript. No build step, no dependencies (only Google Fonts).
 
