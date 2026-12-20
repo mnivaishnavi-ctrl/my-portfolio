@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vaishnavi Choudhary — Portfolio</title>
+  <meta name="description" content="Portfolio of Vaishnavi Choudhary, a B.Tech AI &amp; ML student exploring technology one idea at a time.">
+  <meta name="theme-color" content="#0b0a10">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <!-- Custom cursor (desktop only, hidden via CSS on touch) -->
+  <div class="cursor" aria-hidden="true"></div>
+
+  <!-- Scroll progress bar -->
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <!-- Persistent navigation: "tracklist" -->
+  <header class="nav">
+    <a class="nav__logo" href="#home" aria-label="Vaishnavi Choudhary — home">V<span>.</span>C</a>
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navList" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+    <nav aria-label="Main">
+      <ol class="nav__list" id="navList">
+        <li><a href="#home" data-track="01">Debut</a></li>
+        <li><a href="#about" data-track="02">About</a></li>
+        <li><a href="#education" data-track="03">Journey</a></li>
+        <li><a href="#projects" data-track="04">Creations</a></li>
+        <li><a href="#skills" data-track="05">Sound board</a></li>
+        <li><a href="#certificates" data-track="06">Achievements</a></li>
+        <li><a href="#hobbies" data-track="07">Off-stage</a></li>
+        <li><a href="#contact" data-track="08">Encore</a></li>
+      </ol>
+    </nav>
+  </header>
+
+  <!-- Side "now playing" indicator -->
+  <div class="now" aria-hidden="true">
+    <span class="now__eq"><i></i><i></i><i></i></span>
+    <span id="nowTrack">Track 01 · Debut</span>
+  </div>
+
+  <main>
+    <!-- ================= HOME — THE DEBUT ERA ================= -->
+    <section id="home" class="section hero" data-title="Track 01 · Debut" aria-labelledby="heroTitle">
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <!-- Floating clickable objects -->
+      <div class="floaters" aria-label="Decorative music objects. Click them to play a note.">
+        <button class="floater f1" data-note="261.6" aria-label="Play a note: music note">♪</button>
+        <button class="floater f2" data-note="329.6" aria-label="Play a note: star">✦</button>
+        <button class="floater f3" data-note="392" aria-label="Play a note: heart">♥</button>
+        <button class="floater f4" data-note="523.3" aria-label="Play a note: double note">♫</button>
+        <button class="floater f5" data-note="440" aria-label="Play a note: sparkle">✧</button>
+      </div>
+
+      <div class="hero__stage">
+        <!-- Central composition: layered discs -->
+        <div class="disc-stack" aria-hidden="true">
+          <div class="disc disc--back"></div>
+          <div class="disc disc--main"><span class="disc__hole"></span></div>
+          <div class="disc disc--vinyl"><span class="disc__label">V·C</span></div>
+        </div>
+
+        <p class="eyebrow">Debut Album · Vol. 01</p>
+        <h1 id="heroTitle" class="hero__title">
+          <span class="line"><span class="split" data-split>VAISHNAVI</span></span>
+          <span class="line"><span class="split" data-split>CHOUDHARY</span></span>
+        </h1>
+        <p class="hero__sub">A student exploring the world of technology, one idea at a time.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#about" id="exploreBtn">▶ Explore my portfolio</a>
+          <a class="btn btn--ghost" href="#projects">View creations</a>
+        </div>
+      </div>
+
+      <a class="scroll-hint" href="#about" aria-label="Scroll down to About">
+        <span>Scroll</span><i></i>
+      </a>
+    </section>
+
+    <!-- ================= ABOUT — BEHIND THE MUSIC ================= -->
+    <section id="about" class="section about" data-title="Track 02 · About" aria-labelledby="aboutTitle">
+      <div class="wrap about__grid">
+        <div class="reveal">
+          <p class="eyebrow">Track 02 · Behind the Music</p>
+          <h2 id="aboutTitle" class="h2">Behind the<br><em>music</em></h2>
+        </div>
+        <div class="about__text reveal">
+          <p>Hi, I'm Vaishnavi. I'm a student pursuing a B.Tech in Artificial Intelligence and Machine Learning, and I'm right at the beginning of my programming journey.</p>
+          <p>So far I've learned the fundamentals of Python, picked up the basics of HTML and CSS, and I'm currently exploring JavaScript. Every small project teaches me something new, and that's the part I enjoy most.</p>
+          <p>I'm curious, creative and friendly. I like turning ideas into something I can actually see on a screen, and I'm always happy to keep learning.</p>
+          <ul class="chips" aria-label="Quick facts">
+            <li>B.Tech · AI &amp; ML</li>
+            <li>Python fundamentals</li>
+            <li>HTML &amp; CSS basics</li>
+            <li>Learning JavaScript</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION — MY JOURNEY ================= -->
+    <section id="education" class="section education" data-title="Track 03 · Journey" aria-labelledby="eduTitle">
+      <div class="wrap">
+        <p class="eyebrow reveal">Track 03 · Album Eras</p>
+        <h2 id="eduTitle" class="h2 reveal">My <em>journey</em></h2>
+        <ol class="timeline">
+          <li class="era reveal">
+            <span class="era__tag">Era 01</span>
+            <div class="era__card">
+              <div class="era__disc" aria-hidden="true"></div>
+              <h3>SBP Vidya-Vihar</h3>
+              <p>Where my school years happened and where my curiosity first started growing.</p>
+              <span class="era__status">School</span>
+            </div>
+          </li>
+          <li class="era era--now reveal">
+            <span class="era__tag">Era 02 · Current</span>
+            <div class="era__card">
+              <div class="era__disc era__disc--spin" aria-hidden="true"></div>
+              <h3>Newton School of Technology</h3>
+              <p>S-VYASA University<br>B.Tech in Artificial Intelligence &amp; Machine Learning</p>
+              <span class="era__status">Currently studying</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS — MY CREATIONS ================= -->
+    <section id="projects" class="section projects" data-title="Track 04 · Creations" aria-labelledby="projTitle">
+      <div class="wrap">
+        <p class="eyebrow reveal">Track 04 · Photocard Collection</p>
+        <h2 id="projTitle" class="h2 reveal">My <em>creations</em></h2>
+        <p class="lead reveal">Learning projects from my GitHub. Tap or hover a card to flip it.</p>
+
+        <div class="cards">
+          <!-- Add new projects by copying one <article class="pcard"> block -->
+          <article class="pcard reveal" tabindex="0" aria-label="Digital Detective project card. Press Enter to flip.">
+            <div class="pcard__inner">
+              <div class="pcard__face pcard__front">
+                <span class="pcard__no">No. 01</span>
+                <div class="pcard__art pcard__art--a" aria-hidden="true"><i></i><i></i><i></i></div>
+                <h3>Digital Detective</h3>
+                <span class="pcard__tag">Learning project</span>
+              </div>
+              <div class="pcard__face pcard__back">
+                <h3>Digital Detective</h3>
+                <p>One of my learning projects. The full code, README and details are on GitHub.</p>
+                <a class="btn btn--small" href="https://github.com/mnivaishnavi-ctrl" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pcard reveal" tabindex="0" aria-label="LLM Pipeline Explorer project card. Press Enter to flip.">
+            <div class="pcard__inner">
+              <div class="pcard__face pcard__front">
+                <span class="pcard__no">No. 02</span>
+                <div class="pcard__art pcard__art--b" aria-hidden="true"><i></i><i></i><i></i></div>
+                <h3>LLM Pipeline Explorer</h3>
+                <span class="pcard__tag">Learning project</span>
+              </div>
+              <div class="pcard__face pcard__back">
+                <h3>LLM Pipeline Explorer</h3>
+                <p>One of my learning projects. The full code, README and details are on GitHub.</p>
+                <a class="btn btn--small" href="https://github.com/mnivaishnavi-ctrl" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS — MY SOUND BOARD ================= -->
+    <section id="skills" class="section skills" data-title="Track 05 · Sound board" aria-labelledby="skillsTitle">
+      <div class="wrap">
+        <p class="eyebrow reveal">Track 05 · Sound Board</p>
+        <h2 id="skillsTitle" class="h2 reveal">My <em>sound board</em></h2>
+        <p class="lead reveal">Each channel shows where I honestly am right now. Hover or tap a channel to hear it.</p>
+        <div class="board reveal">
+          <!-- data-level = how many of 5 bars are lit (a stage, not a percentage) -->
+          <button class="channel" data-level="3" data-note="261.6" aria-label="Python: knowledge of fundamentals">
+            <span class="channel__eq" aria-hidden="true"></span>
+            <strong>Python</strong><small>Knowledge of fundamentals</small>
+          </button>
+          <button class="channel" data-level="2" data-note="329.6" aria-label="HTML: basic knowledge">
+            <span class="channel__eq" aria-hidden="true"></span>
+            <strong>HTML</strong><small>Basic knowledge</small>
+          </button>
+          <button class="channel" data-level="2" data-note="392" aria-label="CSS: basic knowledge">
+            <span class="channel__eq" aria-hidden="true"></span>
+            <strong>CSS</strong><small>Basic knowledge</small>
+          </button>
+          <button class="channel channel--learning" data-level="1" data-note="523.3" aria-label="JavaScript: currently learning">
+            <span class="channel__eq" aria-hidden="true"></span>
+            <strong>JavaScript</strong><small>Currently learning</small>
+          </button>
+        </div>
+        <p class="note reveal">Bars show stage of learning, not exact percentages.</p>
+      </div>
+    </section>
+
+    <!-- ================= CERTIFICATES — MY ACHIEVEMENTS ================= -->
+    <section id="certificates" class="section certs" data-title="Track 06 · Achievements" aria-labelledby="certTitle">
+      <div class="wrap">
+        <p class="eyebrow reveal">Track 06 · Achievements</p>
+        <h2 id="certTitle" class="h2 reveal">My <em>achievements</em></h2>
+        <p class="lead reveal">Certificates of participation. Click a card to preview it larger.</p>
+
+        <!-- To add a certificate: copy one <article class="cert"> block and change the paths and text -->
+        <div class="cert-grid">
+          <article class="cert reveal">
+            <button class="cert__thumb" data-full="assets/certificates/icpc-asia-west-amritapuri-2026.jpg" data-title="ICPC Asia West Online Round 2026 — Amritapuri Region" aria-label="Preview ICPC certificate">
+              <img src="assets/certificates/icpc-asia-west-amritapuri-2026-thumb.jpg" alt="Certificate of Participation for Vaishnavi Choudhary, ICPC Asia West Online Round 2026, Amritapuri Region" width="900" height="637" loading="lazy">
+              <span class="cert__zoom">Preview</span>
+            </button>
+            <div class="cert__body">
+              <h3>ICPC Asia West Online Round 2026</h3>
+              <p>Amritapuri Region · Certificate of Participation</p>
+              <p class="cert__date">3 October 2026</p>
+              <div class="cert__actions">
+                <a class="btn btn--small" href="assets/certificates/icpc-asia-west-amritapuri-2026.pdf" target="_blank" rel="noopener">Open PDF</a>
+                <a class="btn btn--small btn--ghost" href="assets/certificates/icpc-asia-west-amritapuri-2026.pdf" download>Download</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="cert reveal">
+            <button class="cert__thumb" data-full="assets/certificates/mini-robo-soccer-2026.jpg" data-title="Mini Robo Soccer Event 2026" aria-label="Preview Mini Robo Soccer certificate">
+              <img src="assets/certificates/mini-robo-soccer-2026-thumb.jpg" alt="Certificate of Participation for Vaishnavi Choudhary, Mini Robo Soccer Event 2026, Newton School of Technology and S-VYASA" width="900" height="588" loading="lazy">
+              <span class="cert__zoom">Preview</span>
+            </button>
+            <div class="cert__body">
+              <h3>Mini Robo Soccer Event 2026</h3>
+              <p>Newton School of Technology × S-VYASA · Certificate of Participation</p>
+              <div class="cert__actions">
+                <a class="btn btn--small" href="assets/certificates/mini-robo-soccer-2026.pdf" target="_blank" rel="noopener">Open PDF</a>
+                <a class="btn btn--small btn--ghost" href="assets/certificates/mini-robo-soccer-2026.pdf" download>Download</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOBBIES — OUTSIDE THE CODE ================= -->
+    <section id="hobbies" class="section hobbies" data-title="Track 07 · Off-stage" aria-labelledby="hobTitle">
+      <div class="wrap">
+        <p class="eyebrow reveal">Track 07 · Off-stage</p>
+        <h2 id="hobTitle" class="h2 reveal">Outside the <em>code</em></h2>
+        <div class="hob-grid">
+          <!-- Chess -->
+          <article class="hob hob--chess reveal">
+            <h3>Chess</h3>
+            <p>Click a square to place a piece.</p>
+            <div class="chessboard" id="chessboard" role="group" aria-label="Chessboard. Click a square to toggle a chess piece."></div>
+          </article>
+
+          <!-- Music -->
+          <article class="hob hob--music reveal">
+            <h3>Music</h3>
+            <p>Press play to start the visualiser. This is a visual only.</p>
+            <div class="player">
+              <button class="player__btn" id="playBtn" aria-pressed="false" aria-label="Play visualiser">▶</button>
+              <div class="player__bars" id="playerBars" aria-hidden="true"></div>
+            </div>
+          </article>
+
+          <!-- Cricket -->
+          <article class="hob hob--cricket reveal">
+            <h3>Cricket</h3>
+            <p>Tap the pitch to bowl a ball.</p>
+            <button class="pitch" id="pitch" aria-label="Bowl a ball">
+              <span class="stumps" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="ball" id="ball" aria-hidden="true"></span>
+              <span class="pitch__msg" id="pitchMsg" aria-live="polite">Ready</span>
+            </button>
+          </article>
+
+          <!-- Movies -->
+          <article class="hob hob--movies reveal">
+            <h3>Movies</h3>
+            <p>Hover or tap a frame to roll the film.</p>
+            <div class="film" id="film" tabindex="0" aria-label="Film strip. Hover or press Enter to scroll.">
+              <div class="film__track">
+                <span>🎬</span><span>🍿</span><span>🎞️</span><span>⭐</span><span>🎬</span><span>🍿</span><span>🎞️</span><span>⭐</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT — THE FINAL ENCORE ================= -->
+    <section id="contact" class="section contact" data-title="Track 08 · Encore" aria-labelledby="contactTitle">
+      <div class="wrap contact__wrap">
+        <p class="eyebrow reveal">Track 08 · The Final Encore</p>
+        <h2 id="contactTitle" class="h2 reveal">Let's <em>connect</em></h2>
+        <p class="lead reveal">Thanks for stepping into my little world. Say hi!</p>
+
+        <div class="contact__list reveal">
+          <div class="contact__row">
+            <a class="contact__link" href="mailto:vaishnavichoudhary2317@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm0 2v.5l8 5.5 8-5.5V7l-8 5.5z"/></svg>
+              vaishnavichoudhary2317@gmail.com
+            </a>
+            <button class="btn btn--small btn--ghost" id="copyEmail" data-email="vaishnavichoudhary2317@gmail.com">Copy email</button>
+          </div>
+          <a class="contact__link" href="https://github.com/mnivaishnavi-ctrl" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            github.com/mnivaishnavi-ctrl
+          </a>
+          <a class="contact__link" href="https://www.linkedin.com/in/vaishnavi-choudhary-383982421/" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn — Vaishnavi Choudhary
+          </a>
+        </div>
+        <p class="copy-msg" id="copyMsg" role="status" aria-live="polite"></p>
+      </div>
+      <footer class="footer">© 2026 Vaishnavi Choudhary · Made with curiosity</footer>
+    </section>
+  </main>
+
+  <!-- Certificate lightbox -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Certificate preview" hidden>
+    <button class="modal__close" id="modalClose" aria-label="Close preview">✕</button>
+    <figure>
+      <img id="modalImg" src="" alt="">
+      <figcaption id="modalCap"></figcaption>
+    </figure>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
